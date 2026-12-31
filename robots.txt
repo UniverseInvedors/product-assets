@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://universeinvedors.github.io/product-assets/sitemap.xml
