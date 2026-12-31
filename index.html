@@ -3,30 +3,96 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Universe Invedors — 37 Original Products Catalog</title>
-  <meta property="og:title" content="Universe Invedors — 37 Original Game & App Showcases" />
-  <meta property="og:description" content="Explore 37 original Kotlin/Jetpack Compose, Flutter & Web-Android products + 14 Free Browser Tools." />
-  <meta property="og:image" content="https://universeinvedors.github.io/product-assets/products/01-8-ball-pool-legends/images/cover.jpg" />
+  <title>Universe Invedors — 37 Original Products, 3D Android Games &amp; Commercial Licensing</title>
+  <meta name="description" content="Universe Invedors builds 34+ live clean-IP Android 3D games, 44+ WebGL browser games, 14 privacy-first studio tools, and enterprise white-label software backed by 1-year managed CI/CD." />
+  <link rel="canonical" href="https://universeinvedors.github.io/product-assets/" />
+  <meta property="og:title" content="Universe Invedors — 37 Original Products &amp; Commercial Licensing" />
+  <meta property="og:description" content="Explore 34+ live Google Play 3D games, 14 privacy-first browser tools, and B2B white-label software licensing." />
+  <meta property="og:image" content="https://universeinvedors.github.io/product-assets/social/2026-12-31/banner_29_cards.jpg" />
+  <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Universe Invedors",
+    "url": "https://universeinvedors.tech/",
+    "sameAs": [
+      "https://github.com/UniverseInvedors",
+      "https://universeinvedors.github.io/product-assets/",
+      "https://games.universeinvedors.tech/"
+    ],
+    "email": "rajmukherjee042@gmail.com",
+    "description": "AI Systems, Privacy-First Browser Studios, 34+ Live Android 3D Games, and B2B White-Label Software Licensing."
+  }
+  </script>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #090d16; color: #e2e8f0; margin: 0; padding: 24px; }
-    .wrap { max-width: 1200px; margin: 0 auto; }
-    h1 { color: #fff; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-top: 24px; }
-    .card { display: block; background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; overflow: hidden; text-decoration: none; color: inherit; }
+    :root { --bg:#070b14; --card:#0f172a; --border:#1e293b; --accent:#38bdf8; --green:#34d399; --gold:#fbbf24; --text:#e2e8f0; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: radial-gradient(circle at top, #0f1b33 0%, var(--bg) 60%); color: var(--text); margin: 0; padding: 24px 16px 56px; line-height: 1.5; }
+    .wrap { max-width: 1240px; margin: 0 auto; }
+    .hero { background: linear-gradient(135deg, rgba(15,23,42,.95), rgba(14,32,62,.85)); border: 1px solid #263754; border-radius: 18px; padding: 28px; margin-bottom: 28px; }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); color: #fff; letter-spacing: -0.02em; }
+    .hero p { margin: 0 0 18px; color: var(--muted); max-width: 820px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: 14px; text-decoration: none; border: 1px solid var(--border); background: #132038; color: #fff; }
+    .btn.primary { background: linear-gradient(135deg, #0ea5e9, #2563eb); border-color: transparent; }
+    .btn.gold { background: linear-gradient(135deg, #f59e0b, #d97706); border-color: transparent; color: #090d16; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+    .stat { background: rgba(7,11,20,.65); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+    .stat strong { display: block; font-size: 20px; color: var(--green); }
+    .stat span { font-size: 12px; color: var(--muted); }
+    h2 { color: #fff; font-size: 22px; margin: 32px 0 12px; }
+    .featured { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; margin-top: 16px; }
+    .card { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .15s ease, border-color .15s ease; }
+    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
     .card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; }
     .meta { padding: 12px 14px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
     .meta h3 { margin: 0; font-size: 15px; color: #fff; }
-    .meta span { color: #34d399; font-weight: 600; font-size: 13px; white-space: nowrap; }
+    .meta span { color: var(--green); font-weight: 600; font-size: 13px; white-space: nowrap; }
+    .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    .footer a { color: var(--accent); text-decoration: none; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>Universe Invedors — 37 Original Products</h1>
-    <p>Led by Sourav Mukherjee (CEO) &amp; Konika Mukherjee (COO) • <a href="https://company.universeinvedors.tech/" style="color:#38bdf8;">Hire / License</a> • <a href="https://universeinvedors.tech/tools" style="color:#38bdf8;">14 Free Tools</a></p>
+    <section class="hero">
+      <h1>Universe Invedors — AI, 3D Gaming &amp; Commercial Software</h1>
+      <p>Led by Sourav Mukherjee (CEO), Konika Mukherjee (COO) &amp; Sounak Mukherjee (CTO). Shipping original clean-IP Android 3D games, privacy-first browser studios, and enterprise white-label software backed by 1-year managed CI/CD.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://universeinvedors.tech/">Explore Web Platform</a>
+        <a class="btn" href="https://games.universeinvedors.tech/">Play 44+ 3D Web Games</a>
+        <a class="btn gold" href="investors.html">Investor &amp; B2B Licensing Brief</a>
+        <a class="btn" href="https://company.universeinvedors.tech/">Hire / Enterprise License</a>
+        <a class="btn" href="mailto:rajmukherjee042@gmail.com">Contact Founders</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>34+ Live Apps</strong><span>Clean-IP Google Play Production Catalog</span></div>
+        <div class="stat"><strong>100% 3-Format Bidding</strong><span>Google AdMob + Unity Ads (Rewarded, Interstitial, Lobby Banner)</span></div>
+        <div class="stat"><strong>$9 – $29 Tools</strong><span>Synced Commercial Browser Studio Licensing</span></div>
+        <div class="stat"><strong>60 FPS / Zero-Clutter</strong><span>No Gameplay Banners · Strict Audio Lifecycle</span></div>
+      </div>
+    </section>
+
+    <h2>Flagship Google Play Releases (Play FREE on Android)</h2>
+    <div class="featured">
+      <a class="card" href="https://play.google.com/store/apps/details?id=com.universeinvedors.twentyninecards"><img src="social/2026-12-31/banner_29_cards.jpg" alt="29 Cards - Elite Edition" /><div class="meta"><h3>29 Cards - Elite Edition</h3><span>Google Play</span></div></a>
+      <a class="card" href="https://play.google.com/store/apps/details?id=com.universeinvedors.snakeodyssey"><img src="social/2026-12-31/banner_snake_odyssey.jpg" alt="Snake Odyssey" /><div class="meta"><h3>Snake Odyssey</h3><span>Google Play</span></div></a>
+      <a class="card" href="https://play.google.com/store/apps/details?id=com.universeinvedors.footballchampions"><img src="social/2026-12-31/banner_football_champions.jpg" alt="Football Champions" /><div class="meta"><h3>Football Champions</h3><span>Google Play</span></div></a>
+      <a class="card" href="https://play.google.com/store/apps/details?id=com.universeinvedors.titanboxing"><img src="social/2026-12-31/banner_titan_boxing.jpg" alt="Titan Boxing Championship" /><div class="meta"><h3>Titan Boxing Championship</h3><span>Google Play</span></div></a>
+      <a class="card" href="https://play.google.com/store/apps/details?id=com.universeinvedors.apexstrikeai"><img src="social/2026-12-31/banner_apex_strike_ai.jpg" alt="Apex Strike AI" /><div class="meta"><h3>Apex Strike AI</h3><span>Google Play</span></div></a>
+    </div>
+
+    <h2>Complete 37-Product Commercial Licensing Catalog</h2>
     <div class="grid">
       <a class="card" href="products/01-8-ball-pool-legends/"><img src="products/01-8-ball-pool-legends/images/cover.jpg" alt="8 Ball Pool Legends" loading="lazy" /><div class="meta"><h3>8 Ball Pool Legends</h3><span>$29 / $199 Ext</span></div></a><a class="card" href="products/02-29-cards-elite-edition/"><img src="products/02-29-cards-elite-edition/images/cover.jpg" alt="29 Cards: Elite Edition" loading="lazy" /><div class="meta"><h3>29 Cards: Elite Edition</h3><span>$29 / $199 Ext</span></div></a><a class="card" href="products/03-ludo-grand-luxe/"><img src="products/03-ludo-grand-luxe/images/cover.jpg" alt="Ludo Grand Luxe" loading="lazy" /><div class="meta"><h3>Ludo Grand Luxe</h3><span>$29 / $179 Ext</span></div></a><a class="card" href="products/04-football-champions/"><img src="products/04-football-champions/images/cover.jpg" alt="Football Champions" loading="lazy" /><div class="meta"><h3>Football Champions</h3><span>$29 / $149 Ext</span></div></a><a class="card" href="products/05-z-state-survival/"><img src="products/05-z-state-survival/images/cover.jpg" alt="Z State Survival" loading="lazy" /><div class="meta"><h3>Z State Survival</h3><span>$39 / $149 Ext</span></div></a><a class="card" href="products/06-block-kingdom/"><img src="products/06-block-kingdom/images/cover.jpg" alt="Block Kingdom: Puzzle RPG" loading="lazy" /><div class="meta"><h3>Block Kingdom: Puzzle RPG</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/07-snake-odyssey/"><img src="products/07-snake-odyssey/images/cover.jpg" alt="Snake Odyssey: Classic Reborn" loading="lazy" /><div class="meta"><h3>Snake Odyssey: Classic Reborn</h3><span>$19 / $99 Ext</span></div></a><a class="card" href="products/08-last-dawn/"><img src="products/08-last-dawn/images/cover.jpg" alt="Last Dawn" loading="lazy" /><div class="meta"><h3>Last Dawn</h3><span>$29 / $149 Ext</span></div></a><a class="card" href="products/09-vanguard-sovereign-conquest/"><img src="products/09-vanguard-sovereign-conquest/images/cover.jpg" alt="Vanguard: Sovereign Conquest" loading="lazy" /><div class="meta"><h3>Vanguard: Sovereign Conquest</h3><span>$29 / $149 Ext</span></div></a><a class="card" href="products/10-titan-boxing-championship/"><img src="products/10-titan-boxing-championship/images/cover.jpg" alt="Titan Boxing Championship" loading="lazy" /><div class="meta"><h3>Titan Boxing Championship</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/11-crazy-restaurant/"><img src="products/11-crazy-restaurant/images/cover.jpg" alt="Crazy Restaurant" loading="lazy" /><div class="meta"><h3>Crazy Restaurant</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/12-magic-pet-rescue/"><img src="products/12-magic-pet-rescue/images/cover.jpg" alt="Magic Pet Rescue" loading="lazy" /><div class="meta"><h3>Magic Pet Rescue</h3><span>$19 / $99 Ext</span></div></a><a class="card" href="products/13-apex-strike-ai/"><img src="products/13-apex-strike-ai/images/cover.jpg" alt="Apex Strike AI" loading="lazy" /><div class="meta"><h3>Apex Strike AI</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/14-indian-rummy/"><img src="products/14-indian-rummy/images/cover.jpg" alt="Indian Rummy Pro" loading="lazy" /><div class="meta"><h3>Indian Rummy Pro</h3><span>$29 / $149 Ext</span></div></a><a class="card" href="products/15-modern-carrom-strike/"><img src="products/15-modern-carrom-strike/images/cover.jpg" alt="Modern Carrom Strike" loading="lazy" /><div class="meta"><h3>Modern Carrom Strike</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/16-cricket-rush/"><img src="products/16-cricket-rush/images/cover.jpg" alt="Cricket Rush" loading="lazy" /><div class="meta"><h3>Cricket Rush</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/17-super-football-goal-master/"><img src="products/17-super-football-goal-master/images/cover.jpg" alt="Super Football: Goal Master" loading="lazy" /><div class="meta"><h3>Super Football: Goal Master</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/18-jelly-hop/"><img src="products/18-jelly-hop/images/feature_graphic.png" alt="Jelly Hop" loading="lazy" /><div class="meta"><h3>Jelly Hop</h3><span>$19 / $99 Ext</span></div></a><a class="card" href="products/19-little-monster-lab/"><img src="products/19-little-monster-lab/images/cover.jpg" alt="Little Monster Lab" loading="lazy" /><div class="meta"><h3>Little Monster Lab</h3><span>$19 / $99 Ext</span></div></a><a class="card" href="products/20-magnet-rush/"><img src="products/20-magnet-rush/images/cover.jpg" alt="Magnet Rush" loading="lazy" /><div class="meta"><h3>Magnet Rush</h3><span>$19 / $99 Ext</span></div></a><a class="card" href="products/21-unicorn-magic-world/"><img src="products/21-unicorn-magic-world/images/cover.jpg" alt="Unicorn Magic World" loading="lazy" /><div class="meta"><h3>Unicorn Magic World</h3><span>$19 / $99 Ext</span></div></a><a class="card" href="products/22-toy-box-world/"><img src="products/22-toy-box-world/images/cover.jpg" alt="Toy Box World" loading="lazy" /><div class="meta"><h3>Toy Box World</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/23-universe-invaders/"><img src="products/23-universe-invaders/images/cover.jpg" alt="Universe Invaders" loading="lazy" /><div class="meta"><h3>Universe Invaders</h3><span>$19 / $99 Ext</span></div></a><a class="card" href="products/24-apex-vanguard/"><img src="products/24-apex-vanguard/images/cover.jpg" alt="Apex Vanguard" loading="lazy" /><div class="meta"><h3>Apex Vanguard</h3><span>$24 / $129 Ext</span></div></a><a class="card" href="products/25-argon-tennis/"><img src="products/25-argon-tennis/images/feature_graphic.png" alt="Argon Tennis" loading="lazy" /><div class="meta"><h3>Argon Tennis</h3><span>Custom License</span></div></a><a class="card" href="products/26-celestial-atlas/"><img src="products/26-celestial-atlas/images/feature_graphic.png" alt="Celestial Atlas" loading="lazy" /><div class="meta"><h3>Celestial Atlas</h3><span>Custom License</span></div></a><a class="card" href="products/27-chess-kingdom/"><img src="products/27-chess-kingdom/images/feature_graphic.png" alt="Chess Kingdom" loading="lazy" /><div class="meta"><h3>Chess Kingdom</h3><span>Custom License</span></div></a><a class="card" href="products/28-cosmicverse-ai-astrology/"><img src="products/28-cosmicverse-ai-astrology/images/feature_graphic.png" alt="CosmicVerse AI Astrology" loading="lazy" /><div class="meta"><h3>CosmicVerse AI Astrology</h3><span>Custom License</span></div></a><a class="card" href="products/29-konika-music-academy/"><img src="products/29-konika-music-academy/images/feature_graphic.png" alt="Konika Music Academy" loading="lazy" /><div class="meta"><h3>Konika Music Academy</h3><span>Custom License</span></div></a><a class="card" href="products/30-panda-school/"><img src="products/30-panda-school/images/feature_graphic.png" alt="Panda School" loading="lazy" /><div class="meta"><h3>Panda School</h3><span>Custom License</span></div></a><a class="card" href="products/31-pranaverse/"><img src="products/31-pranaverse/images/feature_graphic.png" alt="Pranaverse" loading="lazy" /><div class="meta"><h3>Pranaverse</h3><span>Custom License</span></div></a><a class="card" href="products/32-remix-desk-racer/"><img src="products/32-remix-desk-racer/images/feature_graphic.png" alt="Remix Desk Racer" loading="lazy" /><div class="meta"><h3>Remix Desk Racer</h3><span>Custom License</span></div></a><a class="card" href="products/33-scientific-calculator/"><img src="products/33-scientific-calculator/images/feature_graphic.png" alt="Scientific Calculator" loading="lazy" /><div class="meta"><h3>Scientific Calculator</h3><span>Custom License</span></div></a><a class="card" href="products/34-superhero-city-adventure/"><img src="products/34-superhero-city-adventure/images/feature_graphic.png" alt="Superhero City Adventure" loading="lazy" /><div class="meta"><h3>Superhero City Adventure</h3><span>Custom License</span></div></a><a class="card" href="products/35-task-manager/"><img src="products/35-task-manager/images/feature_graphic.png" alt="Task Manager" loading="lazy" /><div class="meta"><h3>Task Manager</h3><span>Custom License</span></div></a><a class="card" href="products/36-yougo/"><img src="products/36-yougo/images/feature_graphic.png" alt="YouGo" loading="lazy" /><div class="meta"><h3>YouGo</h3><span>Custom License</span></div></a><a class="card" href="products/37-cartoon-city/"><img src="products/37-cartoon-city/images/feature_graphic.png" alt="Cartoon City" loading="lazy" /><div class="meta"><h3>Cartoon City</h3><span>Custom License</span></div></a>
     </div>
+
+    <footer class="footer">
+      <span>&copy; 2026 Universe Invedors. All rights reserved.</span>
+      <span><a href="https://universeinvedors.tech/">universeinvedors.tech</a> &middot; <a href="https://3d.universeinvedors.tech/">3D Studio</a> &middot; <a href="https://pdf.universeinvedors.tech/">PDF Studio</a> &middot; <a href="https://code.universeinvedors.tech/">Code IDE</a> &middot; <a href="investors.html">Investors</a></span>
+    </footer>
   </div>
 </body>
 </html>
